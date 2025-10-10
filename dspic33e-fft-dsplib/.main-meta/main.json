@@ -10,11 +10,11 @@
       "shortDescription":"Example code for dsPIC33E devices, demonstrating the implementation of FFT operations using the XC16/XC-DSC DSP Library.",
       "ide":{
          "name":"MPLABX",
-         "semverRange":">=6.00"
+         "semverRange":">=6.25"
       },
       "compiler":{
-         "name":"XC16",
-         "semverRange":"^2.00"
+         "name":"XCDSC",
+         "semverRange":"^3.21"
       },
       "dfp":{
          "name":"dsPIC33E-GM-GP-MC-GU-MU_DFP",
