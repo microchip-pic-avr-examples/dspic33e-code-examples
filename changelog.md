@@ -1,3 +1,8 @@
+# dsPIC33E Code Examples v1.0.2
+### Release Highlights
+
+Patch release to update the DFP in projects.
+
 # dsPIC33E Code Examples v1.0.1
 ### Release Highlights
 
